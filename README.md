@@ -50,3 +50,7 @@ Python, NumPy, pandas, scikit-learn, Matplotlib, Seaborn, Gradio
 - User-based CF outperforms the global mean baseline on RMSE
 - SVD achieves 30.6% Precision@10 -- 3 in 10 recommendations are genuinely liked
 - 93.7% matrix sparsity is typical for real-world recommendation problems
+
+
+## Gradio Interface Demo (HuggingFace Space)
+- https://huggingface.co/spaces/NigelTaruvinga/movie-recommendation-system
